@@ -12,7 +12,7 @@
 | | |
 | --- | --- |
 | 프레임워크 | **Astro 7.x** (`astro@^7.2.3`) |
-| 로컬 경로 | `c:\Users\User_\Desktop\클로드폴더\Code\git_blog` |
+| 로컬 경로 | `c:\Users\User_\Desktop\AI_workspace\workspace\git_blog` |
 | 운영 도메인 | https://gksdydwn.github.io |
 | 저장소 | https://github.com/gksdydwn/gksdydwn.github.io |
 | 배포 | `main`에 push → GitHub Actions 자동 빌드·배포 |
